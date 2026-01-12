@@ -24,3 +24,8 @@
   z-index: 1;
 }
 
+canvas {
+  background: transparent !important;
+}
+
+
